@@ -1,3 +1,5 @@
+![carlosabucci/Price-Reveal](docs/repo-card.svg)
+
 # Price Reveal
 
 **Technical Valuation System for Software Projects**
